@@ -17,3 +17,10 @@ Markdown copies of the Cervixa working documents kept in Google Drive.
 ## Design system and website redesign
 
 [design-system/](design-system/README.md) holds the Cervixa Sleep design system, the product page, cart and checkout redesign, and the Meta ad designs for the Estirador cervical test.
+
+## Analysis
+
+| Document | Date | What it is |
+| :-- | :-- | :-- |
+| [Ad budget rubric](analysis/ad-budget-rubric.md) | 14 Nov 2026 | Testing methodology: daily budgets, cost limits and the rules for launching, killing and promoting a test |
+| [Creative performance report](analysis/creative-performance-report.md) | 11 Nov 2026 | Performance by creative, format and audience, with recommendations |
