@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Checkout España</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Cormorant+Garamond:wght@500;600&amp;display=swap">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#064B86}a:hover{color:#153453}
+button{cursor:pointer}
+input[type=text],input[type=email],input[type=tel]{width:100%;height:52px;box-sizing:border-box;padding:0 14px;border:1px solid #AEB6C0;border-radius:8px;background:#FFFFFF;font-family:inherit;font-size:16px;color:#0D2843}
+input::placeholder{color:#6B7280}
+input:focus{outline:3px solid #65A2D9;outline-offset:1px;border-color:#153453}
+</style>
+</helmet>
+<div style="width: 100%; background: #FFFFFF; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #0D2843">
+<div style="max-width: 480px; margin: 0 auto">
+
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 8px 16px; border-bottom: 1px solid #E5E5E7">
+<img src="/_blob/709c15be0b9971c24a588f7a1baf5c86" alt="Cervixa Sleep" style="width: 108px; height: 42px; object-fit: contain">
+<span style="display: flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; color: #4F6233"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>Pago 100% seguro</span>
+</header>
+
+<ol aria-label="Pasos" style="margin: 0; padding: 12px 16px; list-style: none; display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #5A616B">
+<li style="color: #4F6233">Carrito</li>
+<li aria-hidden="true" style="flex: 1; height: 2px; background: #5F7340"></li>
+<li aria-current="step" style="color: #0D2843; font-weight: 700">Datos y pago</li>
+<li aria-hidden="true" style="flex: 1; height: 2px; background: #E5E5E7"></li>
+<li>Confirmación</li>
+</ol>
+
+<section style="background: #F6F7FB; border-top: 1px solid #E5E5E7; border-bottom: 1px solid #E5E5E7">
+<button type="button" aria-expanded="{{ openAttr }}" onClick="{{ toggleSummary }}" style="width: 100%; min-height: 56px; padding: 8px 16px; border: 0; background: transparent; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-family: inherit; color: #0D2843">
+<span style="display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; text-decoration: underline">{{ summaryLabel }}</span>
+<span style="display: flex; flex-direction: column; align-items: flex-end"><span style="font-size: 18px; font-weight: 700">{{ total }}</span><span style="font-size: 12px; font-weight: 600; color: #4F6233">Ahorras {{ savings }}</span></span>
+</button>
+<sc-if value="{{ open }}" hint-placeholder-val="{{ true }}">
+<div style="padding: 4px 16px 16px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 12px">
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="Almohada Cervixa Mariposa" style="width: 60px; height: 60px; object-fit: cover; border-radius: 8px; border: 1px solid #E5E5E7; flex: none">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 700">Cervixa® Mariposa</span><span style="font-size: 13px; color: #454A50">{{ qtyLabel }}</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; flex: none"><span style="font-size: 14px; font-weight: 700">{{ pillowPrice }}</span><span style="font-size: 12px; color: #5A616B; text-decoration: line-through">{{ pillowWas }}</span></div>
+</div>
+<div style="display: flex; align-items: center; gap: 12px">
+<div aria-hidden="true" style="width: 60px; height: 60px; border-radius: 8px; border: 1px solid #E5E5E7; background: #EFF2E9; display: flex; align-items: center; justify-content: center; flex: none"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5F7340" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-2-4-7-3-5 0M12 9c2-4 7-3 5 0"></path></svg></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 700">Funda de almohada satén blanco</span><span style="font-size: 13px; color: #4F6233; font-weight: 600">Regalo</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; flex: none"><span style="font-size: 14px; font-weight: 700">GRATIS</span><span style="font-size: 12px; color: #5A616B; text-decoration: line-through">5,99€</span></div>
+</div>
+</div>
+</sc-if>
+</section>
+
+<div style="padding: 20px 16px 24px; display: flex; flex-direction: column; gap: 28px">
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 14px; font-weight: 600; text-align: center; color: #454A50">Pago exprés</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px">
+<button type="button" style="height: 48px; border: 0; border-radius: 8px; background: #000000; color: #FFFFFF; font-family: inherit; font-size: 15px; font-weight: 600">Apple Pay</button>
+<button type="button" style="height: 48px; border: 1px solid #AEB6C0; border-radius: 8px; background: #FFFFFF; color: #0D2843; font-family: inherit; font-size: 15px; font-weight: 600">Google Pay</button>
+<button type="button" style="height: 48px; border: 0; border-radius: 8px; background: #F9CD60; color: #0D2843; font-family: inherit; font-size: 15px; font-weight: 700">PayPal</button>
+</div>
+<div style="display: flex; align-items: center; gap: 12px; font-size: 13px; color: #5A616B"><span style="flex: 1; height: 1px; background: #E5E5E7"></span>o rellena tus datos<span style="flex: 1; height: 1px; background: #E5E5E7"></span></div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.03em"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 50%; background: #153453; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">1</span>Contacto</h2>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Correo electrónico<input type="email" name="email" autocomplete="email" inputmode="email" placeholder="tu@correo.com"><span style="font-weight: 400; color: #5A616B">Aquí te enviamos la confirmación y el seguimiento.</span></label>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.03em"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 50%; background: #153453; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">2</span>Entrega</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Nombre<input type="text" name="given-name" autocomplete="given-name"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Apellidos<input type="text" name="family-name" autocomplete="family-name"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Dirección<input type="text" name="address" autocomplete="street-address" placeholder="Calle, número, piso y puerta"></label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Código postal<input type="text" name="postal-code" autocomplete="postal-code" inputmode="numeric" maxlength="5" placeholder="28001"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Ciudad<input type="text" name="city" autocomplete="address-level2"></label>
+</div>
+<span style="margin-top: -6px; font-size: 13px; color: #5A616B">Con el código postal rellenamos ciudad y provincia por ti.</span>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Teléfono móvil<input type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="+34 600 000 000"><span style="font-weight: 400; color: #5A616B">Solo para que el repartidor pueda avisarte.</span></label>
+<div style="display: flex; align-items: center; gap: 12px; padding: 14px; border: 2px solid #153453; border-radius: 10px; background: #F6F7FB">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#153453" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M1 6h13v10H1zM14 9h4l4 4v3h-8z"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>
+<span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700">Envío estándar 24/48 h</span><span style="font-size: 13px; color: #454A50">Pedido tramitado en 24-48 horas laborables</span></span>
+<span style="font-size: 15px; font-weight: 700; color: #4F6233">Gratis</span>
+</div>
+</section>
+
+<label style="display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 12px; cursor: pointer; {{ bumpStyle }}">
+<input type="checkbox" checked="{{ bump }}" onChange="{{ toggleBump }}" style="width: 24px; height: 24px; margin: 0; accent-color: #153453; flex: none">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; line-height: 20px; font-weight: 700">Añade la 3.ª almohada por solo 19,00€</span><span style="font-size: 13px; line-height: 18px; color: #454A50">Te sale a 28,00€ por almohada. Se envía en el mismo paquete.</span></span>
+<span style="font-size: 15px; font-weight: 700; flex: none">+19,00€</span>
+</label>
+
+<section style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0 0 4px; display: flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; letter-spacing: -0.03em"><span aria-hidden="true" style="width: 28px; height: 28px; border-radius: 50%; background: #153453; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 14px">3</span>Pago</h2>
+<div role="radiogroup" aria-label="Método de pago" style="display: flex; flex-direction: column; gap: 8px">
+
+<div style="border-radius: 10px; {{ sCard }}">
+<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; cursor: pointer"><input type="radio" name="pay" checked="{{ isCard }}" onChange="{{ payCard }}" style="width: 22px; height: 22px; margin: 0; accent-color: #153453; flex: none"><span style="flex: 1; font-size: 15px; font-weight: 700">Tarjeta</span><span style="font-size: 12px; color: #5A616B">Visa · Mastercard · Maestro</span></label>
+<sc-if value="{{ isCard }}" hint-placeholder-val="{{ true }}">
+<div style="padding: 4px 14px 14px; display: flex; flex-direction: column; gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Número de tarjeta<input type="text" name="cc-number" autocomplete="cc-number" inputmode="numeric" placeholder="1234 5678 9012 3456"></label>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">Caducidad<input type="text" name="cc-exp" autocomplete="cc-exp" inputmode="numeric" placeholder="MM / AA"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600">CVC<input type="text" name="cc-csc" autocomplete="cc-csc" inputmode="numeric" maxlength="4" placeholder="3 dígitos"></label>
+</div>
+</div>
+</sc-if>
+</div>
+
+<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; border-radius: 10px; cursor: pointer; {{ sBizum }}"><input type="radio" name="pay" checked="{{ isBizum }}" onChange="{{ payBizum }}" style="width: 22px; height: 22px; margin: 0; accent-color: #153453; flex: none"><span style="flex: 1; font-size: 15px; font-weight: 700">Bizum</span><span style="font-size: 12px; color: #5A616B">Confirmas desde tu banco</span></label>
+
+<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 6px 14px; box-sizing: border-box; border-radius: 10px; cursor: pointer; {{ sKlarna }}"><input type="radio" name="pay" checked="{{ isKlarna }}" onChange="{{ payKlarna }}" style="width: 22px; height: 22px; margin: 0; accent-color: #153453; flex: none"><span style="flex: 1; font-size: 15px; font-weight: 700">Klarna</span><span style="font-size: 12px; color: #5A616B; text-align: right">3 plazos de {{ third }} sin intereses</span></label>
+
+<label style="display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 0 14px; border-radius: 10px; cursor: pointer; {{ sCod }}"><input type="radio" name="pay" checked="{{ isCod }}" onChange="{{ payCod }}" style="width: 22px; height: 22px; margin: 0; accent-color: #153453; flex: none"><span style="flex: 1; font-size: 15px; font-weight: 700">Contra reembolso</span><span style="font-size: 12px; color: #5A616B">Pagas al recibirlo</span></label>
+
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 8px; padding-top: 16px; border-top: 1px solid #E5E5E7; font-size: 15px">
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Subtotal</span><span>{{ total }}</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>Envío</span><span style="color: #4F6233; font-weight: 600">Gratis</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; color: #4F6233; font-weight: 600"><span>Tu ahorro</span><span>−{{ savings }}</span></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-top: 8px; font-size: 20px; font-weight: 700"><span>Total <span style="font-size: 12px; font-weight: 400; color: #5A616B">IVA incluido</span></span><span>{{ total }}</span></div>
+<a href="#codigo" style="align-self: flex-start; min-height: 44px; display: flex; align-items: center; font-size: 14px; font-weight: 600">¿Tienes un código de descuento?</a>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 12px">
+<button type="button" style="min-height: 60px; padding: 8px 16px; border: 0; border-radius: 10px; background: #153453; color: #FFFFFF; font-family: inherit; font-size: 18px; font-weight: 700; display: flex; align-items: center; justify-content: center; gap: 10px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>{{ payLabel }}</button>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-size: 12px; line-height: 16px; font-weight: 600; text-align: center; color: #052033">
+<li style="display: flex; flex-direction: column; align-items: center; gap: 6px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.700L3 8"></path><path d="M3 3v5h5"></path><path d="M9 12l2 2 4-4"></path></svg>14 días para devoluciones</li>
+<li style="display: flex; flex-direction: column; align-items: center; gap: 6px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg>Garantía de 14 días</li>
+<li style="display: flex; flex-direction: column; align-items: center; gap: 6px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1zM14 9h4l4 4v3h-8z"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>Envío gratis 24/48 h</li>
+</ul>
+</section>
+
+<figure style="margin: 0; padding: 16px; background: #E7E9F5; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+<svg role="img" aria-label="5 de 5 estrellas" width="92" height="18" viewBox="0 0 130 24" fill="#CBA320"><path d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(26)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(52)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(78)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(104)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path></svg>
+<blockquote style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 20px; line-height: 25px; font-weight: 500; color: #102A37">«Muy cómoda y parece de buena calidad. El cuello queda mucho más relajado.»</blockquote>
+<figcaption style="font-size: 13px; color: #3C4043">Carlos M., Madrid · Compra verificada · 4,8 de media en 250 reseñas</figcaption>
+</figure>
+
+<p style="margin: 0; font-size: 13px; line-height: 19px; text-align: center; color: #454A50">¿Dudas con tu pedido? Escríbenos a <a href="mailto:cervixasleep@myverostore.com">cervixasleep@myverostore.com</a></p>
+
+</div>
+
+<div style="position: sticky; bottom: 0; background: #FFFFFF; border-top: 1px solid #E5E5E7; box-shadow: 0 -8px 24px rgba(13, 40, 67, 0.12); padding: 10px 16px; display: flex; align-items: center; gap: 12px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column"><span style="font-size: 12px; color: #454A50">Total, envío incluido</span><span style="font-size: 19px; font-weight: 700">{{ total }}</span></div>
+<button type="button" style="min-height: 48px; padding: 8px 22px; border: 0; border-radius: 10px; background: #153453; color: #FFFFFF; font-family: inherit; font-size: 16px; font-weight: 700">Pagar</button>
+</div>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2800}}'>
+class Component extends DCLogic {
+renderVals() {
+const s = this.state || {};
+const eur = (n) => n.toFixed(2).replace('.', ',') + '€';
+const bump = !!s.bump;
+const pay = s.pay || 'card';
+const open = s.open ?? true;
+const price = bump ? 83.99 : 64.99;
+const was = bump ? 194.97 : 129.98;
+const on = 'border: 2px solid #153453; background: #F6F7FB;';
+const off = 'border: 1px solid #AEB6C0; background: #FFFFFF;';
+const setPay = (p) => () => this.setState({ pay: p });
+return {
+bump, open, openAttr: open ? 'true' : 'false',
+summaryLabel: open ? 'Ocultar resumen del pedido' : 'Ver resumen del pedido',
+toggleSummary: () => this.setState({ open: !open }),
+toggleBump: () => this.setState({ bump: !bump }),
+bumpStyle: bump ? 'background: #E2F2FF; border: 2px solid #153453;' : 'background: #E2F2FF; border: 2px dashed #65A2D9;',
+qtyLabel: bump ? '3 almohadas' : '2 almohadas',
+pillowPrice: eur(price), pillowWas: eur(was), total: eur(price), savings: eur(was - price + 5.99), third: eur(price / 3),
+payLabel: 'Pagar ' + eur(price),
+isCard: pay === 'card', isBizum: pay === 'bizum', isKlarna: pay === 'klarna', isCod: pay === 'cod',
+sCard: pay === 'card' ? on : off, sBizum: pay === 'bizum' ? on : off, sKlarna: pay === 'klarna' ? on : off, sCod: pay === 'cod' ? on : off,
+payCard: setPay('card'), payBizum: setPay('bizum'), payKlarna: setPay('klarna'), payCod: setPay('cod')
+};
+}
+}
+</script>
+</body>
+</html>

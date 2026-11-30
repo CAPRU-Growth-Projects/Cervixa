@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Patterns</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#BBC3CE}a:hover{color:#FFFFFF}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1400px; box-sizing: border-box; padding: 64px; background: #F1F0F6; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #0D2843; display: flex; flex-direction: column; gap: 36px">
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<div style="font-family: 'Noto Sans', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #5F7340">04 · Patterns</div>
+<h1 style="margin: 0; font-size: 52px; line-height: 1.05; font-weight: 700; letter-spacing: -0.04em">Sections that build the page</h1>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; align-items: start">
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<article style="background: #FFFFFF; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="Cuscino Cervixa su un letto con testiera blu" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px">
+<h3 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.04em">Allineamento ergonomico</h3>
+<p style="margin: 0; font-size: 16px; line-height: 26px; letter-spacing: 0.03em; color: #454A50">Mantiene il collo e le spalle nella posizione corretta per tutta la notte.</p>
+</article>
+<article style="background: #14375D; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; color: #FFFFFF">
+<img src="/_blob/ef8b3d2941007d8b1501735369d8d701" alt="Mano che preme la schiuma viscoelastica del cuscino" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px">
+<h3 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.04em">Schiuma adattabile</h3>
+<p style="margin: 0; font-size: 16px; line-height: 26px; letter-spacing: 0.03em">Viscoelastico di alta qualità che si adatta alla tua forma e distribuisce il peso in modo uniforme.</p>
+</article>
+<div style="font-family: 'Noto Sans', sans-serif; font-size: 12px; line-height: 1.45; color: #5A616B">Feature cards alternate white and navy down the page. Radius 20, image radius 14, padding 24.</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<article style="background: #FFFFFF; border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; gap: 20px">
+<h3 style="margin: 0; font-size: 32px; line-height: 36px; font-weight: 700; letter-spacing: -0.04em">Se ti capita questo, hai bisogno di Cervixa…</h3>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 14px; font-size: 17px; line-height: 24px; letter-spacing: -0.01em; color: #35383D">
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#9BAF7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="16" cy="16" r="14"></circle><path d="M11 16.500l3.500 3.500L21 12"></path></svg>Ti svegli con un dolore al collo</li>
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#9BAF7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="16" cy="16" r="14"></circle><path d="M11 16.500l3.500 3.500L21 12"></path></svg>Non riesci a trovare una posizione comoda</li>
+<li style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="#9BAF7C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="16" cy="16" r="14"></circle><path d="M11 16.500l3.500 3.500L21 12"></path></svg>Passi molte ore davanti al computer</li>
+</ul>
+</article>
+
+<article style="background: #FAFAFC; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 0 0 12px #E7E9F5">
+<div style="display: flex; align-items: center; justify-content: space-between">
+<svg role="img" aria-label="5 stelle su 5" width="100" height="20" viewBox="0 0 130 24" fill="#CBA320"><path d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(26)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(52)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(78)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(104)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path></svg>
+<span style="font-size: 13px; font-style: italic; letter-spacing: 0.04em; color: #3C4043">Acquisto verificato</span>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 21px; line-height: 27px; font-weight: 500; color: #102A37">«Fin dalla prima settimana ho notato una diminuzione della tensione al collo e non mi sveglio più con una sensazione di fastidio.»</p>
+<div style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 50%; background: #E6E1F6; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700">MG</span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 18px; font-weight: 700; letter-spacing: -0.03em">María G.</span><span style="font-size: 13px; font-style: italic; letter-spacing: 0.04em; color: #3C4043">Valencia • 14 marzo 2026</span></div>
+</div>
+</article>
+
+<div style="margin-top: 12px; background: #F3F3F3; border-radius: 12px; padding: 16px; display: flex; gap: 14px; font-family: 'Noto Sans', sans-serif; color: #2F2F2F">
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="Cervixa Farfalla" style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px; border: 1px solid #E6E6E6; flex: none">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px"><span style="font-size: 15px; font-weight: 700; letter-spacing: 0.06em">Cervixa® Farfalla</span><span style="font-size: 13px; letter-spacing: 0.06em; color: #5A616B">Quantità 2</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px"><span style="font-size: 13px; color: #5A616B; text-decoration: line-through">129,98€</span><span style="font-size: 15px; font-weight: 700; letter-spacing: 0.04em">55,99€</span><span style="padding: 4px 8px; border-radius: 3px; background: #064B86; color: #C9DDB4; font-size: 12px; letter-spacing: 0.06em">Risparmi 73,99€</span></div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 44px; line-height: 46px; font-weight: 600; letter-spacing: -0.01em; text-align: center">Domande frequenti</h3>
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<button type="button" aria-expanded="true" style="display: flex; align-items: flex-start; gap: 12px; min-height: 44px; padding: 0; border: 0; background: transparent; text-align: left; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; line-height: 25px; font-weight: 500; letter-spacing: -0.02em; color: #0D2843"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="flex: none; margin-top: 3px"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><span style="flex: 1">Quanto tempo ci vuole prima che si notino i miglioramenti?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" style="flex: none; margin-top: 4px"><path d="M5 12h14"></path></svg></button>
+<p style="margin: 0 0 0 32px; font-size: 15px; line-height: 25px; letter-spacing: 0.03em; color: #484D51">La maggior parte degli utenti inizia a percepire una minore tensione al collo già dalla prima notte.</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 20px; padding: 20px">
+<button type="button" aria-expanded="false" style="display: flex; align-items: flex-start; gap: 12px; width: 100%; min-height: 44px; padding: 0; border: 0; background: transparent; text-align: left; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 18px; line-height: 25px; font-weight: 500; letter-spacing: -0.02em; color: #0D2843"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 3px"><path d="M1 6h13v10H1zM14 9h4l4 4v3h-8z"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg><span style="flex: 1">Quanto tempo ci vuole per la spedizione?</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" style="flex: none; margin-top: 4px"><path d="M5 12h14M12 5v14"></path></svg></button>
+</div>
+</div>
+
+<section style="background: #072541; border-radius: 20px; padding: 28px 24px; display: flex; flex-direction: column; gap: 18px; color: #FFFFFF">
+<div style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E4B937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 38px; line-height: 40px; font-weight: 600">Garanzie</h3></div>
+<p style="margin: 0; font-size: 16px; line-height: 27px; letter-spacing: -0.01em; color: #BBC3CE">Tutti i prodotti sono coperti da una <strong style="color: #FFFFFF">garanzia di 14 giorni.</strong> La garanzia copre i difetti di fabbricazione e i danni subiti durante il trasporto.</p>
+<div style="background: #233B57; border: 1px solid #34506F; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">Assistenza clienti</span>
+<a href="mailto:cervixasleep@myverostore.com" style="font-size: 15px; letter-spacing: 0.04em; text-decoration: none">cervixasleep@myverostore.com</a>
+</div>
+</section>
+<div style="font-family: 'Noto Sans', sans-serif; font-size: 12px; line-height: 1.45; color: #5A616B">Policy sections close the page on Navy 900 with serif headings and gold line icons.</div>
+</div>
+
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

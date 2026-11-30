@@ -13,3 +13,7 @@ Markdown copies of the Cervixa working documents kept in Google Drive.
 | [Tentative SOW (draft)](docs/sow-draft.md) | 10 Nov 2026 | Draft scope of work for paid acquisition on Meta |
 | [Business case: mattress-partner channel](docs/business-case-mattress-partner-channel.md) | Nov 2026 | Case for selling through mattress manufacturers in Spain and Portugal |
 | [Business case deck](docs/business-case-deck.md) | Nov 2026 | Text of the 10-slide deck for the business case |
+
+## Design system and website redesign
+
+[design-system/](design-system/README.md) holds the Cervixa Sleep design system, the product page, cart and checkout redesign, and the Meta ad designs for the Estirador cervical test.

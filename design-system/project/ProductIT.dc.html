@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Product page</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Cormorant+Garamond:wght@500;600;700&amp;family=Noto+Sans:wght@400;500;700&amp;family=Inter:wght@400;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#F3F3F3}
+a{color:#BBC3CE}a:hover{color:#FFFFFF}
+button{cursor:pointer}
+</style>
+</helmet>
+<div style="width: 100%; background: #F3F3F3; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #0D2843">
+<div style="max-width: 480px; margin: 0 auto; background: #F3F3F3">
+
+<sc-if value="{{ pageView }}" hint-placeholder-val="{{ true }}">
+
+<div style="min-height: 40px; background: #153453; color: #FFFFFF; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 20px; padding: 6px 12px; box-sizing: border-box; font-family: 'Noto Sans', sans-serif; font-size: 12px; letter-spacing: 0.05em">
+<span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 6h13v10H1zM14 9h4l4 4v3h-8z"></path><circle cx="6" cy="18" r="2"></circle><circle cx="18" cy="18" r="2"></circle></svg>{{ t.ann1 }}</span>
+<span style="display: flex; align-items: center; gap: 6px"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"></path><path d="M5 10h10a4 4 0 0 1 0 8h-3"></path></svg>{{ t.ann2 }}</span>
+</div>
+
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 6px 12px; border-bottom: 1px solid #E5E5E7">
+<button type="button" aria-label="{{ t.menu }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #0D2843"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+<img src="/_blob/709c15be0b9971c24a588f7a1baf5c86" alt="Cervixa Sleep" style="width: 118px; height: 46px; object-fit: contain">
+<button type="button" aria-label="{{ t.cartH }}" onClick="{{ openCart }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #0D2843"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 13H6z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button>
+</header>
+
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 18px">
+
+<a href="#reviews" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 44px; margin: -8px 0; text-decoration: none; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-weight: 700">
+<svg role="img" aria-label="4,8 / 5" width="92" height="18" viewBox="0 0 130 24" fill="#CBA320"><path d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(26)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(52)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(78)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(104)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path></svg>
+<span style="color: #2F2F2F; text-decoration: underline">{{ t.rating }}</span>
+</a>
+
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="{{ t.imgAlt }}" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 12px; border: 1px solid #E5E5E7; box-sizing: border-box">
+
+<a href="#reviews" style="display: flex; align-items: center; gap: 12px; padding: 14px; background: #E7E9F5; border-radius: 12px; text-decoration: none">
+<span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 50%; background: #E3EAD9; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; color: #0D2843; flex: none">CM</span>
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 19px; line-height: 23px; font-weight: 500; color: #102A37">{{ t.q2 }}</span><span style="font-size: 12px; font-style: italic; letter-spacing: 0.04em; color: #3C4043">{{ q2By }}</span></span>
+</a>
+
+<div style="background: #F6F7FB; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<h1 style="margin: 0; font-size: 24px; line-height: 29px; font-weight: 700; letter-spacing: -0.03em">{{ t.title }}</h1>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 21px; color: #454A50">
+<sc-for list="{{ benefits }}" as="ben" hint-placeholder-count="3">
+<li style="display: flex; align-items: center; gap: 10px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="#9BAF7C" stroke-width="2.500" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><circle cx="16" cy="16" r="14"></circle><path d="M11 16.500l3.500 3.500L21 12"></path></svg>{{ ben.text }}</li>
+</sc-for>
+</ul>
+</div>
+
+<div role="status" style="display: flex; align-items: center; gap: 10px; padding: 10px 14px; background: #FFF5EB; border: 1px solid #F9D2AE; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 13px; line-height: 18px; letter-spacing: 0.03em; color: #883900">
+<span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #F89C6B; flex: none"></span>
+<span><strong>{{ t.stockA }}</strong> {{ t.stockB }}</span>
+</div>
+
+<div style="display: flex; align-items: center; gap: 10px; font-family: 'Noto Sans', sans-serif; font-size: 15px; line-height: 20px; font-weight: 700; letter-spacing: 0.02em; color: #00548C; text-align: center"><span style="flex: 1; min-width: 12px; height: 1px; background: #BFC5CC"></span>{{ t.pick }}<span style="flex: 1; min-width: 12px; height: 1px; background: #BFC5CC"></span></div>
+
+<div role="radiogroup" aria-label="{{ t.pick }}" style="display: flex; flex-direction: column; gap: 14px; font-family: 'Noto Sans', sans-serif">
+<sc-for list="{{ bundles }}" as="b" hint-placeholder-count="3">
+<label style="display: flex; flex-direction: column; border-radius: 12px; box-sizing: border-box; overflow: hidden; cursor: pointer; {{ b.style }}">
+<sc-if value="{{ b.hero }}" hint-placeholder-val="{{ false }}"><span style="display: block; padding: 7px 14px; background: #153453; color: #F9CD60; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-align: center">{{ t.band }}</span></sc-if>
+<div style="display: flex; align-items: center; gap: 14px; {{ b.rowStyle }}">
+<input type="radio" name="bundle" checked="{{ b.on }}" onChange="{{ b.pick }}" style="width: 22px; height: 22px; margin: 0; accent-color: #044B8B; flex: none">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px">
+<span style="font-weight: 700; color: #060606; {{ b.titleStyle }}">{{ b.title }}</span>
+<span style="font-size: 13px; text-transform: uppercase; color: #1763AE">{{ b.sub }}</span>
+<sc-if value="{{ b.hasGift }}" hint-placeholder-val="{{ false }}"><span style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #4F6233"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-2-4-7-3-5 0M12 9c2-4 7-3 5 0"></path></svg>{{ b.gift }}</span></sc-if>
+<sc-if value="{{ b.noGift }}" hint-placeholder-val="{{ false }}"><span style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #5A616B"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"></path></svg>{{ t.noGift }}</span></sc-if>
+</span>
+<span style="display: flex; flex-direction: column; align-items: flex-end; gap: 2px; flex: none">
+<span style="font-weight: 700; color: #060606; {{ b.titleStyle }}">{{ b.price }}</span>
+<span style="font-size: 13px; color: #434343; text-decoration: line-through">{{ b.was }}</span>
+<span style="font-size: 12px; color: #454A50">{{ b.each }}</span>
+<span style="margin-top: 2px; padding: 2px 8px; border-radius: 3px; background: #064B86; color: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.04em">{{ b.save }}</span>
+</span>
+</div>
+</label>
+</sc-for>
+</div>
+
+<sc-if value="{{ single }}" hint-placeholder-val="{{ false }}">
+<div role="status" style="background: #FFF5EB; border: 2px solid #F89C6B; border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 12px; font-family: 'Noto Sans', sans-serif; color: #883900">
+<div style="font-size: 17px; line-height: 23px; font-weight: 700">{{ t.fomoH }}</div>
+<ul style="margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; font-size: 14px; line-height: 20px">
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" style="flex: none"><path d="M5 5l14 14M19 5L5 19"></path></svg>{{ t.fomo1 }}</li>
+<li style="display: flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round" style="flex: none"><path d="M5 5l14 14M19 5L5 19"></path></svg>{{ t.fomo2 }}</li>
+</ul>
+<button type="button" onClick="{{ pickTwo }}" style="min-height: 48px; padding: 8px 14px; border: 0; border-radius: 6px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">{{ t.fomoBtn }}</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ hasGift }}" hint-placeholder-val="{{ true }}">
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 19px; font-weight: 600; color: #0D2843"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5F7340" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-2-4-7-3-5 0M12 9c2-4 7-3 5 0"></path></svg><span>{{ giftMsg }}</span></div>
+<div aria-hidden="true" style="height: 6px; border-radius: 3px; background: #E5E5E7; overflow: hidden"><div style="height: 6px; border-radius: 3px; background: #5F7340; width: {{ giftBar }}"></div></div>
+</div>
+</sc-if>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700; letter-spacing: -0.03em">{{ t.bumpTitle }}</h2>
+<sc-for list="{{ bumps }}" as="a" hint-placeholder-count="2">
+<label style="display: flex; align-items: center; gap: 12px; padding: 12px 14px; min-height: 44px; border-radius: 12px; box-sizing: border-box; cursor: pointer; font-family: 'Noto Sans', sans-serif; {{ a.style }}">
+<input type="checkbox" checked="{{ a.on }}" onChange="{{ a.toggle }}" style="width: 22px; height: 22px; margin: 0; accent-color: #044B8B; flex: none">
+<span style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 700; color: #2F2F2F">{{ a.name }}</span><span style="font-size: 12px; color: #5A616B">{{ a.desc }}</span></span>
+<span style="font-size: 15px; font-weight: 700; color: #2F2F2F; flex: none">+{{ a.price }}</span>
+</label>
+</sc-for>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 10px">
+<button type="button" onClick="{{ openCart }}" style="min-height: 56px; padding: 8px 16px; border: 0; border-radius: 6px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">{{ t.cta }} · {{ total }}</button>
+<div style="font-family: 'Noto Sans', sans-serif; font-size: 13px; line-height: 18px; text-align: center; color: #454A50">{{ klarna }}</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; font-family: 'Inter', sans-serif; font-size: 12px; line-height: 16px; letter-spacing: 0.02em; text-align: center; color: #052033; font-weight: 600">
+<div style="background: #F6F7FB; border: 1px solid #E5E5E7; border-radius: 10px; padding: 14px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#052033" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.700L3 8"></path><path d="M3 3v5h5"></path><path d="M9 12l2 2 4-4"></path></svg><span>{{ t.trust1 }}</span></div>
+<div style="background: #F6F7FB; border: 1px solid #E5E5E7; border-radius: 10px; padding: 14px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#052033" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg><span>{{ t.trust2 }}</span></div>
+<div style="background: #F6F7FB; border: 1px solid #E5E5E7; border-radius: 10px; padding: 14px 6px; display: flex; flex-direction: column; align-items: center; gap: 8px"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#052033" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><span>{{ t.trust3 }}</span></div>
+</div>
+
+</div>
+
+<section style="background: #F1F0F6; padding: 48px 16px; display: flex; flex-direction: column; gap: 20px">
+<h2 style="margin: 0; font-size: 38px; line-height: 42px; font-weight: 700; letter-spacing: -0.04em; text-align: center">{{ t.whyH }}</h2>
+<p style="margin: 0; font-size: 17px; line-height: 27px; letter-spacing: 0.03em; color: #454A50; text-align: center">{{ t.whyP }}</p>
+<article style="background: #FFFFFF; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="{{ t.imgAlt }}" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px">
+<h3 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.04em">{{ t.f1H }}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 26px; letter-spacing: 0.03em; color: #454A50">{{ t.f1P }}</p>
+</article>
+<article style="background: #14375D; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px; color: #FFFFFF">
+<img src="/_blob/ef8b3d2941007d8b1501735369d8d701" alt="{{ t.f2H }}" style="width: 100%; height: 200px; object-fit: cover; border-radius: 14px">
+<h3 style="margin: 0; font-size: 28px; line-height: 32px; font-weight: 700; letter-spacing: -0.04em">{{ t.f2H }}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 26px; letter-spacing: 0.03em">{{ t.f2P }}</p>
+</article>
+<div style="background: #153453; border-radius: 20px; padding: 24px 20px; display: flex; flex-direction: column; gap: 12px; color: #FFFFFF; text-align: center">
+<h3 style="margin: 0; font-size: 26px; line-height: 30px; font-weight: 700; letter-spacing: -0.04em">{{ t.midH }}</h3>
+<p style="margin: 0; font-size: 16px; line-height: 24px">{{ t.midP }}</p>
+<button type="button" onClick="{{ pickTwoAndOpen }}" style="min-height: 48px; padding: 8px 16px; border: 0; border-radius: 6px; background: #F9CD60; color: #153453; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">{{ t.midBtn }}</button>
+</div>
+</section>
+
+<section id="reviews" style="background: #E7E9F5; padding: 48px 16px; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 42px; line-height: 44px; font-weight: 600; letter-spacing: -0.01em">{{ t.revH }}</h2>
+<div style="font-size: 15px; line-height: 21px; font-weight: 700; letter-spacing: -0.02em">{{ t.revAvg }}</div>
+<article style="background: #FAFAFC; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 8px">
+<svg role="img" aria-label="5 / 5" width="92" height="18" viewBox="0 0 130 24" fill="#CBA320"><path d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(26)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(52)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(78)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path><path transform="translate(104)" d="M12 1l3.200 7.200 7.800.700-5.900 5.100 1.800 7.600L12 17.600 5.100 21.600l1.800-7.600L1 8.900l7.800-.700z"></path></svg>
+<span style="font-size: 13px; font-style: italic; letter-spacing: 0.04em; color: #3C4043">{{ t.verified }}</span>
+</div>
+<p style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 21px; line-height: 27px; font-weight: 500; color: #102A37">{{ t.quote }}</p>
+<div style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="width: 46px; height: 46px; border-radius: 50%; background: #E6E1F6; display: flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 700; flex: none">MG</span>
+<div style="display: flex; flex-direction: column"><span style="font-size: 18px; font-weight: 700; letter-spacing: -0.03em">María G.</span><span style="font-size: 13px; font-style: italic; letter-spacing: 0.04em; color: #3C4043">{{ t.revMeta }}</span></div>
+</div>
+</article>
+</section>
+
+<section style="padding: 48px 16px; display: flex; flex-direction: column; gap: 14px">
+<h2 style="margin: 0 0 6px; font-family: 'Cormorant Garamond', serif; font-size: 42px; line-height: 44px; font-weight: 600; letter-spacing: -0.01em; text-align: center">{{ t.faqH }}</h2>
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 18px; line-height: 25px; font-weight: 500; letter-spacing: -0.02em">{{ t.faq1Q }}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 25px; letter-spacing: 0.03em; color: #484D51">{{ t.faq1A }}</p>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 20px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-size: 18px; line-height: 25px; font-weight: 500; letter-spacing: -0.02em">{{ t.faq2Q }}</h3>
+<p style="margin: 0; font-size: 15px; line-height: 25px; letter-spacing: 0.03em; color: #484D51">{{ t.faq2A }}</p>
+</div>
+</section>
+
+<section style="background: #072541; padding: 40px 16px; display: flex; flex-direction: column; gap: 18px; color: #FFFFFF">
+<div style="display: flex; align-items: center; gap: 14px"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E4B937" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"></path><path d="M9 12l2 2 4-4"></path></svg><h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 38px; line-height: 40px; font-weight: 600">{{ t.garH }}</h2></div>
+<p style="margin: 0; font-size: 16px; line-height: 27px; letter-spacing: -0.01em; color: #BBC3CE">{{ t.garP }}</p>
+<div style="background: #233B57; border: 1px solid #34506F; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase">{{ t.support }}</span>
+<a href="mailto:cervixasleep@myverostore.com" style="font-size: 15px; letter-spacing: 0.03em; text-decoration: none; overflow-wrap: anywhere">cervixasleep@myverostore.com</a>
+</div>
+</section>
+
+<div style="position: sticky; bottom: 0; background: #FFFFFF; border-top: 1px solid #E5E5E7; box-shadow: 0 -8px 24px rgba(13, 40, 67, 0.12); padding: 10px 16px; display: flex; align-items: center; gap: 12px; font-family: 'Noto Sans', sans-serif">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 13px; color: #454A50">{{ bundleTitle }}</span><span style="font-size: 17px; font-weight: 700; color: #060606">{{ total }} <span style="font-size: 12px; font-weight: 400; color: #434343; text-decoration: line-through">{{ wasTotal }}</span></span></div>
+<button type="button" onClick="{{ openCart }}" style="min-height: 48px; padding: 8px 18px; border: 0; border-radius: 6px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase">{{ t.cta }}</button>
+</div>
+
+</sc-if>
+
+<sc-if value="{{ cartView }}" hint-placeholder-val="{{ false }}">
+<div style="font-family: 'Noto Sans', sans-serif; color: #2F2F2F">
+
+<header style="display: flex; align-items: center; justify-content: space-between; padding: 10px 12px 10px 16px; border-bottom: 1px solid #E5E5E7">
+<div style="display: flex; align-items: center; gap: 12px"><img src="/_blob/709c15be0b9971c24a588f7a1baf5c86" alt="Cervixa Sleep" style="width: 118px; height: 46px; object-fit: contain"><h1 style="margin: 0; font-size: 15px; font-weight: 700; letter-spacing: 0.04em">{{ t.cartH }}</h1></div>
+<button type="button" aria-label="{{ t.back }}" onClick="{{ closeCart }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #2F2F2F"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"></path></svg></button>
+</header>
+
+<div style="padding: 16px; display: flex; flex-direction: column; gap: 16px">
+
+<div style="background: #FFFFFF; border: 1px solid #E5E5E7; border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; align-items: center; gap: 10px; font-size: 14px; line-height: 19px; font-weight: 700; color: #0D2843"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5F7340" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-2-4-7-3-5 0M12 9c2-4 7-3 5 0"></path></svg><span>{{ giftMsg }}</span></div>
+<div aria-hidden="true" style="height: 6px; border-radius: 3px; background: #E5E5E7; overflow: hidden"><div style="height: 6px; border-radius: 3px; background: #5F7340; width: {{ giftBar }}"></div></div>
+</div>
+
+<div style="display: flex; gap: 12px">
+<img src="/_blob/a3ac0c9207625937e24783e0dccc3c69" alt="{{ t.imgAlt }}" style="width: 80px; height: 80px; object-fit: cover; border-radius: 8px; border: 1px solid #E6E6E6; flex: none">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 15px; font-weight: 700; letter-spacing: 0.04em">{{ t.short }}</span>
+<div style="display: flex; align-self: flex-start; border: 1px solid #E6E6E6; border-radius: 4px">
+<button type="button" aria-label="−" onClick="{{ less }}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 18px; font-weight: 700; color: #2F2F2F">−</button>
+<span aria-label="{{ t.qty }}" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border-left: 1px solid #E6E6E6; border-right: 1px solid #E6E6E6; font-size: 14px">{{ qty }}</span>
+<button type="button" aria-label="+" onClick="{{ more }}" style="width: 44px; height: 44px; border: 0; background: transparent; font-size: 18px; font-weight: 700; color: #2F2F2F">+</button>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex: none"><span style="font-size: 13px; color: #5A616B; text-decoration: line-through">{{ bundleWas }}</span><span style="font-size: 16px; font-weight: 700">{{ bundlePrice }}</span><span style="padding: 4px 8px; border-radius: 3px; background: #064B86; color: #FFFFFF; font-size: 12px; letter-spacing: 0.04em">{{ bundleSave }}</span></div>
+</div>
+
+<sc-if value="{{ hasGift }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; gap: 12px; align-items: center">
+<div aria-hidden="true" style="width: 80px; height: 80px; border-radius: 8px; border: 1px solid #E6E6E6; background: #EFF2E9; display: flex; align-items: center; justify-content: center; flex: none"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#5F7340" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v4H3zM5 13v8h14v-8M12 9v12M12 9c-2-4-7-3-5 0M12 9c2-4 7-3 5 0"></path></svg></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700; letter-spacing: 0.04em">{{ t.giftName }}</span><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #4F6233">{{ t.giftLabel }}</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; gap: 4px; flex: none"><span style="font-size: 13px; color: #5A616B; text-decoration: line-through">5,99€</span><span style="font-size: 16px; font-weight: 700">{{ t.free }}</span></div>
+</div>
+</sc-if>
+
+<sc-for list="{{ cartAddons }}" as="a" hint-placeholder-count="0">
+<div style="display: flex; gap: 12px; align-items: center">
+<div aria-hidden="true" style="width: 80px; height: 80px; border-radius: 8px; border: 1px solid #E6E6E6; background: #F6F7FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#153453" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700; letter-spacing: 0.02em">{{ a.name }}</span><span style="font-size: 12px; color: #5A616B">{{ a.desc }}</span></div>
+<div style="display: flex; flex-direction: column; align-items: flex-end; flex: none"><span style="font-size: 16px; font-weight: 700">{{ a.price }}</span><button type="button" aria-label="{{ a.removeLabel }}" onClick="{{ a.toggle }}" style="width: 44px; height: 44px; border: 0; background: transparent; color: #2F2F2F"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"></path></svg></button></div>
+</div>
+</sc-for>
+
+<sc-if value="{{ canUpgrade }}" hint-placeholder-val="{{ true }}">
+<div style="background: #E2F2FF; border: 2px solid #65A2D9; border-radius: 12px; padding: 14px; display: flex; align-items: center; gap: 12px">
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 15px; line-height: 20px; font-weight: 700; color: #060606">{{ upTitle }}</span><span style="font-size: 13px; line-height: 18px; color: #1763AE">{{ upSub }}</span></div>
+<button type="button" onClick="{{ more }}" style="min-height: 44px; padding: 6px 14px; border: 0; border-radius: 4px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; flex: none">{{ t.add }}</button>
+</div>
+</sc-if>
+
+<sc-if value="{{ hasRecs }}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<h2 style="margin: 4px 0 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-align: center">{{ t.recH }}</h2>
+<sc-for list="{{ recs }}" as="a" hint-placeholder-count="3">
+<div style="background: #FFFFFF; border-radius: 12px; padding: 12px; display: flex; align-items: center; gap: 12px">
+<div aria-hidden="true" style="width: 56px; height: 56px; border-radius: 8px; border: 1px solid #E6E6E6; background: #F6F7FB; display: flex; align-items: center; justify-content: center; flex: none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#153453" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l9-5 9 5v8l-9 5-9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg></div>
+<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px"><span style="font-size: 14px; line-height: 18px; font-weight: 700">{{ a.name }}</span><span style="font-size: 14px"><strong>{{ a.price }}</strong> <span style="font-size: 12px; color: #5A616B; text-decoration: line-through">{{ a.was }}</span></span></div>
+<button type="button" onClick="{{ a.toggle }}" style="min-height: 44px; padding: 6px 12px; border: 0; border-radius: 4px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; flex: none">{{ t.add }}</button>
+</div>
+</sc-for>
+</div>
+</sc-if>
+
+<div style="border-top: 1px solid #E5E5E7; padding-top: 14px; display: flex; flex-direction: column; gap: 8px; font-size: 14px">
+<div style="display: flex; justify-content: space-between; gap: 12px; color: #4F6233; font-weight: 700"><span>{{ t.saveRow }}</span><span>−{{ savings }}</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px"><span>{{ t.ship }}</span><span>{{ t.shipFree }}</span></div>
+<div style="display: flex; justify-content: space-between; gap: 12px; font-size: 17px; font-weight: 700"><span>{{ t.subtotal }}</span><span>{{ total }}</span></div>
+</div>
+
+<button type="button" style="min-height: 56px; padding: 8px 16px; border: 0; border-radius: 8px; background: #153453; color: #FFFFFF; font-family: 'Noto Sans', sans-serif; font-size: 16px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase">{{ t.checkout }} · {{ total }}</button>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; line-height: 18px; text-align: center; color: #454A50">
+<span>{{ klarna }}</span>
+<span>{{ t.secure }}</span>
+</div>
+<button type="button" onClick="{{ closeCart }}" style="min-height: 44px; border: 0; background: transparent; color: #153453; font-family: 'Noto Sans', sans-serif; font-size: 14px; font-weight: 700; text-decoration: underline">{{ t.back }}</button>
+
+</div>
+</div>
+</sc-if>
+
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"lang":{"editor":"enum","options":["it","es","pt"],"default":"it"},"startInCart":{"editor":"boolean","default":false},"$preview":{"width":390,"height":4700}}'>
+class Component extends DCLogic {
+copy() {
+return {
+it: {
+ann1: 'Spedizione gratuita in 24/48 ore', ann2: '14 giorni per i resi', menu: 'Menu', cartH: 'Il tuo carrello',
+imgAlt: 'Cuscino Cervixa su un letto con testiera blu',
+title: 'Cervixa® Farfalla – Cuscino cervicale in memory foam', short: 'Cervixa® Farfalla', rating: '4,8 · 250 recensioni',
+ben: ['Allinea collo e spalle per tutta la notte', 'Memory foam che si adatta alla tua forma', 'Ideale per qualsiasi posizione durante il sonno'],
+stockA: 'Scorte limitate!', stockB: 'Sono rimaste solo 11 unità disponibili',
+pick: 'Scegli il tuo pacchetto e risparmia di più',
+bTitle: ['1 cuscino', '2 cuscini', '3 cuscini'], bSub: ['Offerta speciale', 'Ideale per le coppie', 'Ideale per tutta la famiglia'],
+ribbon: ['', 'La più conveniente', 'Massimo risparmio'], each: ' cad.', save: 'Risparmi ', giftTag: 'Federa in raso in regalo',
+band: 'Consigliato · 2 al prezzo pieno di 1', noGift: 'Regalo non incluso', fomoH: 'Con 1 solo cuscino rinunci a 26,98€ di vantaggi',
+fomo1: '2° cuscino a 22,00€ invece di 42,99€', fomo2: 'Federa in raso in regalo (valore 5,99€)', fomoBtn: 'Passa a 2 cuscini · +22,00€',
+giftLocked: 'Aggiungi il 2° cuscino per soli 22,00€ e ricevi la federa in raso in regalo', giftOpen: 'Regalo sbloccato: federa in raso (valore 5,99€)',
+bumpTitle: 'Completa il tuo riposo',
+aName: { cs: 'Federa in raso extra', mel: 'Melatonina – 60 capsule', air: 'Cervixa® AirFlow Pro – Dilatatore nasale magnetico' },
+aDesc: { cs: 'Raso bianco · una in più per il cambio', mel: 'Integratore per la sera', air: 'Kit iniziale' },
+add: 'Aggiungi', remove: 'Rimuovi', cta: 'Acquista ora', klarna: 'o 3 rate da {x} senza interessi con Klarna',
+trust1: 'Rimborso garantito 14 giorni', trust2: 'Pagamento sicuro al 100%', trust3: 'Gli originali Cervixa®',
+whyH: 'Perché Cervixa®?', whyP: 'La differenza sta nella struttura. Un cuscino progettato per proteggere il collo e migliorare il riposo.',
+f1H: 'Allineamento ergonomico', f1P: 'Mantiene il collo e le spalle nella posizione corretta per tutta la notte, eliminando i punti di pressione critici.',
+f2H: 'Schiuma adattabile', f2P: 'Viscoelastico di alta qualità che si adatta alla tua forma e distribuisce il peso in modo uniforme.',
+midH: 'Dormite in due?', midP: 'Il secondo cuscino costa solo 22,00€ in più, con la federa in raso in regalo.', midBtn: 'Scegli 2 cuscini',
+revH: 'Clienti che già dormono meglio', q2: '«Molto comoda e sembra di buona qualità. Il collo risulta molto più rilassato.»', revAvg: 'Valutazione media di 4,8 basata su 250 recensioni', verified: 'Acquisto verificato',
+quote: '«Fin dalla prima settimana ho notato una diminuzione della tensione al collo e non mi sveglio più con una sensazione di fastidio.»', revMeta: 'Valencia • 14 marzo 2026',
+faqH: 'Domande frequenti', faq1Q: 'Quanto tempo ci vuole prima che si notino i miglioramenti?', faq1A: 'La maggior parte degli utenti inizia a percepire una minore tensione al collo già dalla prima notte. Il corpo potrebbe impiegare qualche giorno per adattarsi completamente alla nuova posizione di riposo.',
+faq2Q: 'Quanto tempo ci vuole per la spedizione?', faq2A: 'Gli ordini verranno evasi entro 24-48 ore lavorative dalla conferma del pagamento.',
+garH: 'Garanzie', garP: 'Tutti i prodotti sono coperti da una garanzia di 14 giorni. La garanzia copre i difetti di fabbricazione e i danni subiti durante il trasporto.', support: 'Assistenza clienti',
+qty: 'Quantità', giftName: 'Federa in raso bianca', giftLabel: 'Regalo', free: 'GRATIS',
+up2: 'Aggiungi il 2° cuscino per soli 22,00€', up2s: 'Con 1 solo rinunci a 26,98€ di vantaggi', up3: 'Aggiungi il 3° cuscino per soli 19,00€', up3s: 'Solo 28,00€ a cuscino',
+recH: 'Consigliati per te', saveRow: 'Stai risparmiando', ship: 'Spedizione', shipFree: 'Gratuita', subtotal: 'Subtotale',
+checkout: 'Procedi al pagamento', secure: 'Pagamento sicuro · 14 giorni per i resi', back: 'Continua lo shopping'
+},
+es: {
+ann1: 'Envío gratis en 24/48 h', ann2: '14 días para devoluciones', menu: 'Menú', cartH: 'Tu carrito',
+imgAlt: 'Almohada Cervixa sobre una cama con cabecero azul',
+title: 'Cervixa® Mariposa – Almohada cervical viscoelástica', short: 'Cervixa® Mariposa', rating: '4,8 · 250 reseñas',
+ben: ['Alinea cuello y hombros toda la noche', 'Viscoelástica que se adapta a tu forma', 'Ideal para cualquier postura al dormir'],
+stockA: '¡Stock limitado!', stockB: 'Solo quedan 11 unidades disponibles',
+pick: 'Elige tu pack y ahorra más',
+bTitle: ['1 almohada', '2 almohadas', '3 almohadas'], bSub: ['Oferta especial', 'Ideal para parejas', 'Ideal para toda la familia'],
+ribbon: ['', 'Mejor valor', 'Máximo ahorro'], each: '/ud.', save: 'Ahorras ', giftTag: 'Funda de satén de regalo',
+band: 'Recomendado · 2 al precio original de 1', noGift: 'Regalo no incluido', fomoH: 'Con 1 sola almohada renuncias a 26,98€ en ventajas',
+fomo1: '2.ª almohada a 22,00€ en lugar de 42,99€', fomo2: 'Funda de satén de regalo (valor 5,99€)', fomoBtn: 'Cambiar a 2 almohadas · +22,00€',
+giftLocked: 'Añade la 2.ª almohada por solo 22,00€ y llévate la funda de satén de regalo', giftOpen: 'Regalo desbloqueado: funda de satén (valor 5,99€)',
+bumpTitle: 'Completa tu descanso',
+aName: { cs: 'Funda de satén extra', mel: 'Melatonina – 60 cápsulas', air: 'Cervixa® AirFlow Pro – Dilatador nasal magnético' },
+aDesc: { cs: 'Satén blanco · una más para el cambio', mel: 'Complemento para la noche', air: 'Kit inicial' },
+add: 'Añadir', remove: 'Quitar', cta: 'Comprar ahora', klarna: 'o 3 plazos de {x} sin intereses con Klarna',
+trust1: 'Devolución garantizada 14 días', trust2: 'Pago 100% seguro', trust3: 'Los originales Cervixa®',
+whyH: '¿Por qué Cervixa®?', whyP: 'La diferencia está en la estructura. Una almohada diseñada para proteger el cuello y mejorar el descanso.',
+f1H: 'Alineación ergonómica', f1P: 'Mantiene el cuello y los hombros en la posición correcta toda la noche, eliminando los puntos de presión críticos.',
+f2H: 'Espuma adaptable', f2P: 'Viscoelástica de alta calidad que se adapta a tu forma y distribuye el peso de manera uniforme.',
+midH: '¿Dormís dos?', midP: 'La segunda almohada cuesta solo 22,00€ más, con la funda de satén de regalo.', midBtn: 'Elegir 2 almohadas',
+revH: 'Clientes que ya duermen mejor', q2: '«Muy cómoda y parece de buena calidad. El cuello queda mucho más relajado.»', revAvg: 'Valoración media de 4,8 basada en 250 reseñas', verified: 'Compra verificada',
+quote: '«Desde la primera semana noté menos tensión en el cuello y ya no me despierto con sensación de molestia.»', revMeta: 'Valencia • 14 de marzo de 2026',
+faqH: 'Preguntas frecuentes', faq1Q: '¿Cuánto tiempo tarda en notarse la mejora?', faq1A: 'La mayoría de los usuarios empieza a notar menos tensión en el cuello desde la primera noche. El cuerpo puede tardar unos días en adaptarse por completo a la nueva postura de descanso.',
+faq2Q: '¿Cuánto tarda el envío?', faq2A: 'Los pedidos se tramitan en 24-48 horas laborables desde la confirmación del pago.',
+garH: 'Garantías', garP: 'Todos los productos están cubiertos por una garantía de 14 días. La garantía cubre los defectos de fabricación y los daños sufridos durante el transporte.', support: 'Atención al cliente',
+qty: 'Cantidad', giftName: 'Funda de almohada satén blanco', giftLabel: 'Regalo', free: 'GRATIS',
+up2: 'Añade la 2.ª almohada por solo 22,00€', up2s: 'Con 1 sola renuncias a 26,98€ en ventajas', up3: 'Añade la 3.ª almohada por solo 19,00€', up3s: 'Solo 28,00€ por almohada',
+recH: 'Recomendados para ti', saveRow: 'Estás ahorrando', ship: 'Envío', shipFree: 'Gratis', subtotal: 'Subtotal',
+checkout: 'Finalizar compra', secure: 'Pago seguro · 14 días para devoluciones', back: 'Seguir comprando'
+},
+pt: {
+ann1: 'Envio grátis em 24/48 h', ann2: '14 dias para devoluções', menu: 'Menu', cartH: 'O seu carrinho',
+imgAlt: 'Almofada Cervixa numa cama com cabeceira azul',
+title: 'Cervixa® Borboleta – Almofada cervical viscoelástica', short: 'Cervixa® Borboleta', rating: '4,8 · 250 avaliações',
+ben: ['Alinha pescoço e ombros toda a noite', 'Viscoelástica que se adapta à sua forma', 'Ideal para qualquer posição ao dormir'],
+stockA: 'Stock limitado!', stockB: 'Restam apenas 11 unidades disponíveis',
+pick: 'Escolha o seu pack e poupe mais',
+bTitle: ['1 almofada', '2 almofadas', '3 almofadas'], bSub: ['Oferta especial', 'Ideal para casais', 'Ideal para toda a família'],
+ribbon: ['', 'Melhor valor', 'Máxima poupança'], each: '/un.', save: 'Poupa ', giftTag: 'Fronha de cetim de oferta',
+band: 'Recomendado · 2 pelo preço original de 1', noGift: 'Oferta não incluída', fomoH: 'Com 1 só almofada abdica de 26,98€ em vantagens',
+fomo1: '2.ª almofada a 22,00€ em vez de 42,99€', fomo2: 'Fronha de cetim de oferta (valor 5,99€)', fomoBtn: 'Mudar para 2 almofadas · +22,00€',
+giftLocked: 'Adicione a 2.ª almofada por apenas 22,00€ e receba a fronha de cetim de oferta', giftOpen: 'Oferta desbloqueada: fronha de cetim (valor 5,99€)',
+bumpTitle: 'Complete o seu descanso',
+aName: { cs: 'Fronha de cetim extra', mel: 'Melatonina – 60 cápsulas', air: 'Cervixa® AirFlow Pro – Dilatador nasal magnético' },
+aDesc: { cs: 'Cetim branco · mais uma para a troca', mel: 'Suplemento para a noite', air: 'Kit inicial' },
+add: 'Adicionar', remove: 'Remover', cta: 'Comprar agora', klarna: 'ou 3 prestações de {x} sem juros com Klarna',
+trust1: 'Devolução garantida 14 dias', trust2: 'Pagamento 100% seguro', trust3: 'Os originais Cervixa®',
+whyH: 'Porquê Cervixa®?', whyP: 'A diferença está na estrutura. Uma almofada concebida para proteger o pescoço e melhorar o descanso.',
+f1H: 'Alinhamento ergonómico', f1P: 'Mantém o pescoço e os ombros na posição correta durante toda a noite, eliminando os pontos de pressão críticos.',
+f2H: 'Espuma adaptável', f2P: 'Viscoelástica de alta qualidade que se adapta à sua forma e distribui o peso de modo uniforme.',
+midH: 'Dormem a dois?', midP: 'A segunda almofada custa apenas mais 22,00€, com a fronha de cetim de oferta.', midBtn: 'Escolher 2 almofadas',
+revH: 'Clientes que já dormem melhor', q2: '«Muito confortável e parece de boa qualidade. O pescoço fica muito mais relaxado.»', revAvg: 'Avaliação média de 4,8 com base em 250 avaliações', verified: 'Compra verificada',
+quote: '«Desde a primeira semana notei menos tensão no pescoço e já não acordo com sensação de desconforto.»', revMeta: 'Valência • 14 de março de 2026',
+faqH: 'Perguntas frequentes', faq1Q: 'Quanto tempo demora até notar melhorias?', faq1A: 'A maioria dos utilizadores começa a sentir menos tensão no pescoço logo na primeira noite. O corpo pode demorar alguns dias a adaptar-se por completo à nova posição de descanso.',
+faq2Q: 'Quanto tempo demora o envio?', faq2A: 'As encomendas são processadas em 24-48 horas úteis após a confirmação do pagamento.',
+garH: 'Garantias', garP: 'Todos os produtos estão cobertos por uma garantia de 14 dias. A garantia cobre defeitos de fabrico e danos sofridos durante o transporte.', support: 'Apoio ao cliente',
+qty: 'Quantidade', giftName: 'Fronha de cetim branca', giftLabel: 'Oferta', free: 'GRÁTIS',
+up2: 'Adicione a 2.ª almofada por apenas 22,00€', up2s: 'e receba a fronha de cetim de oferta', up3: 'Adicione a 3.ª almofada por apenas 19,00€', up3s: 'Apenas 28,00€ por almofada',
+recH: 'Recomendados para si', saveRow: 'Está a poupar', ship: 'Envio', shipFree: 'Grátis', subtotal: 'Subtotal',
+checkout: 'Finalizar compra', secure: 'Pagamento seguro · 14 dias para devoluções', back: 'Continuar a comprar'
+}
+};
+}
+renderVals() {
+const all = this.copy();
+const t = all[this.props.lang] || all.it;
+const s = this.state || {};
+const eur = (n) => n.toFixed(2).replace('.', ',') + '€';
+const B = [{ p: 42.99, w: 64.99, pct: '34%' }, { p: 64.99, w: 129.98, pct: '50%' }, { p: 83.99, w: 194.97, pct: '57%' }];
+const A = [{ id: 'cs', p: 5.99, w: 0 }, { id: 'mel', p: 9.99, w: 0 }, { id: 'air', p: 23.39, w: 25.99 }];
+const b = s.bundle ?? 2;
+const startCart = this.props.startInCart === true || this.props.startInCart === 'true';
+const inCart = s.inCart ?? startCart;
+const on = s.addons || {};
+const setBundle = (n) => () => this.setState({ bundle: Math.max(1, Math.min(3, n)) });
+const toggle = (id) => () => this.setState({ addons: { ...on, [id]: !on[id] } });
+const bundles = B.map((x, i) => {
+const sel = b === i + 1;
+const hero = i === 1;
+const style = hero
+? (sel ? 'background: #FFFFFF; border: 3px solid #153453; box-shadow: 0 8px 24px rgba(13, 40, 67, 0.18);' : 'background: #E2F2FF; border: 3px solid #153453;')
+: (sel ? 'background: #FFFFFF; border: 2px solid #08466F;' : 'background: #F6F7FB; border: 1px solid #C9CFD6;');
+return {
+title: t.bTitle[i], sub: i === 2 ? t.ribbon[2] : t.bSub[i], hero, gift: t.giftTag, hasGift: i > 0, noGift: i === 0,
+price: eur(x.p), was: eur(x.w), each: eur(x.p / (i + 1)) + t.each, save: t.save + (hero ? eur(x.w - x.p) : x.pct), on: sel, pick: setBundle(i + 1),
+style, rowStyle: hero ? 'padding: 18px 14px;' : 'padding: 12px 14px;', titleStyle: hero ? 'font-size: 22px;' : 'font-size: 16px;'
+};
+});
+const addons = A.map((x) => ({
+id: x.id, name: t.aName[x.id], desc: t.aDesc[x.id], price: eur(x.p), was: x.w ? eur(x.w) : '', on: !!on[x.id], toggle: toggle(x.id),
+removeLabel: t.remove + ' ' + t.aName[x.id],
+style: on[x.id] ? 'background: #FFFFFF; border: 2px solid #08466F;' : 'background: #FFFFFF; border: 2px solid #E5E5E7;'
+}));
+const cur = B[b - 1];
+let total = cur.p;
+let savings = cur.w - cur.p + (b >= 2 ? 5.99 : 0);
+let wasTotal = cur.w;
+A.forEach((x) => { if (on[x.id]) { total += x.p; wasTotal += x.w || x.p; if (x.w) savings += x.w - x.p; } });
+const recs = addons.filter((a) => !a.on);
+return {
+t, q2By: 'Carlos M. · ' + t.verified, pageView: !inCart, cartView: inCart,
+benefits: t.ben.map((text) => ({ text })),
+bundles, bumps: addons.slice(0, 2), cartAddons: addons.filter((a) => a.on), recs, hasRecs: recs.length > 0,
+giftMsg: b >= 2 ? t.giftOpen : t.giftLocked, giftBar: b >= 2 ? '100%' : '50%', hasGift: b >= 2, single: b === 1, pickTwo: setBundle(2),
+total: eur(total), wasTotal: eur(wasTotal), savings: eur(savings), klarna: t.klarna.replace('{x}', eur(total / 3)),
+bundleTitle: t.bTitle[b - 1], bundlePrice: eur(cur.p), bundleWas: eur(cur.w), bundleSave: t.save + eur(cur.w - cur.p), qty: b,
+canUpgrade: b < 3, upTitle: b === 1 ? t.up2 : t.up3, upSub: b === 1 ? t.up2s : t.up3s,
+less: setBundle(b - 1), more: setBundle(b + 1),
+openCart: () => this.setState({ inCart: true }), closeCart: () => this.setState({ inCart: false }),
+pickTwoAndOpen: () => this.setState({ bundle: Math.max(2, b), inCart: true })
+};
+}
+}
+</script>
+</body>
+</html>
